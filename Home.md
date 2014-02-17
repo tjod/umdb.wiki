@@ -1,1 +1,1 @@
-umdb is an attempt to define universal molecular file format, or at least a unified molecular file format.  But [can there be a universal molecular file format?](can there be a universal molecular file format?) [can there be a universal molecular file format?](a test page)
+umdb is an attempt to define universal molecular file format, or at least a unified molecular file format.  But [can there be a universal molecular file format?](universal molecular file format)
