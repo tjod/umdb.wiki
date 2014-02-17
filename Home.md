@@ -1,4 +1,5 @@
 umdb is an attempt to define universal molecular file format, or at least a unified molecular file format.
 * [can there be a universal molecular file format?](universal molecular file format)
-* [SQLite schema](Sqlite schema) to store molecular structure data
+* [SQLite schema diagram](Sqlite schema) to store molecular structure data
+* [SQL tables](SQL tables) to store molecular structure data
 * [Sample SQL](Sample SQL) to insert and select data
