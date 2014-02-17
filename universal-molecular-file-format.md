@@ -1,4 +1,4 @@
-* Can there be a universal molecular file format?
+<!-- --- title:  Can there be a universal molecular file format? -->
 
 ###Current file formats###
 Nearly every computer application has its unique file format used to store molecular structure files. Typically, these files contain a common core of structural information consisting of atom and bond details. Often there are additional pieces of information, for example atom types, partial charges, and molecular properties. In order to allow structural information to be shared among these various applications, inter-conversion programs have been created. The [Convrt](#convrt)<sup>1</sup> program was an early approach to the inter-conversion of molecular structure files.  [OpenBabel](http://openbabel.org/docs/dev/FileFormats/Overview.html) has support for 118 formats in total. It can read 88 formats and can write 89 formats.
