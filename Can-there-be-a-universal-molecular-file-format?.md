@@ -11,3 +11,7 @@ The definition of a text file format often refers to specific columns used to st
 
 ### Molecules in a database ###
 The [Design and Use of Relational Databases in Chemistry](http://www.gnova.com/book/), showed how relational databases can be used to store and manipulate chemical structures and information.  The format of the information is defined using a collection of tables.  These tables contain the information about molecules, atoms and bonds.  The individual pieces of information, such as atom types or coordinates are stored in columns of a table.  These columns are not to be confused with columns in punched cards or traditional text files described above.  In a relational database information is structured by defining relationships among the tables.  This structure is much more flexible than that provided by sections or blocks in a text file format, or even the [basic tree model](http://en.wikipedia.org/wiki/XML#Criticism) structure in a XML/CML file.
+
+### References ###
+These references are not availbale in a on-line form.
+1.Computer-Assisted Drug Design, Y.C. Martin, K.H. Kim, T.D. Koschmann, TJ O'Donnell, Proceedings of the VI International Conference on Computers in Chemical Research and Education (ICCCRE), Washington, D.C., July, 1982.
