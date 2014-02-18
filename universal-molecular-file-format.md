@@ -1,6 +1,6 @@
 ##Can there be a universal molecular file format?##
 
-###Current file formats###
+###Common file formats###
 Nearly every computer application has its unique file format used to store molecular structure files. Typically, these files contain a common core of structural information consisting of atom and bond details. Often there are additional pieces of information, for example atom types, partial charges, and molecular properties. In order to allow structural information to be shared among these various applications, inter-conversion programs have been created. The [Convrt](#convrt)<sup>1</sup> program was an early approach to the inter-conversion of molecular structure files.  [OpenBabel](http://openbabel.org/docs/dev/FileFormats/Overview.html) has support for 118 formats in total. It can read 88 formats and can write 89 formats.
 
 There are a few common molecular file formats, such as the [Protein Data Bank](http://www.rcsb.org/pdb/static.do?p=file_formats/pdb/index.html) (PDB) format or the [mol/sdf formats](http://accelrys.com/products/informatics/cheminformatics/ctfile-formats/no-fee.php). Many applications can read and write these formats. In order to handle larger structures or include more molecular or atomic information, some applications have defined non-standard extension of the original pdb, mol or sdf file.  Unless these extensions are carefully documented, sharing data in these file formats can cause problems for programs expecting the standard format.
