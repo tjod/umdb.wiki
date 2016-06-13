@@ -4,4 +4,4 @@
 * [SQLite schema diagram](Sqlite schema) to store molecular structure data
 * [SQL tables](SQL tables) to store molecular structure data
 * [Sample SQL](Sample SQL) to insert and select data
-* ACS Spring 2016 San Diego presentation
+* [ACS Spring 2016 San Diego presentation](https://github.com/tjod/umdb/blob/master/presentation.pdf)
