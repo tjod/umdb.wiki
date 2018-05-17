@@ -1,6 +1,6 @@
-##Can there be a universal molecular file format?##
+## Can there be a universal molecular file format? ##
 
-###Common file formats###
+### Common file formats ###
 Nearly every computational chemistry application has its unique file format used to store molecular structure files. Typically, these files contain a core of structural information consisting of atom and bond details. Often there are additional pieces of information, for example atom types, partial charges, and molecular properties. In order to allow structural information to be shared among these various applications, inter-conversion programs have been created. The [Convrt](#convrt)<sup>1</sup> program was an early approach to the inter-conversion of molecular structure files.  [OpenBabel](http://openbabel.org/docs/dev/FileFormats/Overview.html) has support for 118 formats in total. It can read 88 formats and can write 89 formats.
 
 There are a few very common molecular file formats, such as the Protein Data Bank [(PDB) format](http://www.rcsb.org/pdb/static.do?p=file_formats/pdb/index.html) or the [mol/sdf formats](http://accelrys.com/products/informatics/cheminformatics/ctfile-formats/no-fee.php). Many applications can read and write these formats. In order to handle larger structures or include more molecular or atomic information, some applications have defined non-standard extension of the original pdb, mol or sdf file.  Unless these extensions are carefully documented, sharing data in these file formats can cause problems for programs expecting the standard format.
@@ -20,7 +20,7 @@ What if we could have all the benefits of a relational database, but still keep 
 
 A SQLite database is a [single cross-platform file](http://www.sqlite.org/onefile.html).  It can be stored, moved, network-shared, renamed, backed up, emailed and even deleted and corrupted like any other file.  While it may not be advisable to store millions of compounds in a single SQLite database file, many thousands of chemical structures can be easily accommodated.  The [umdb](Home) project provides a schema of a SQLite database as well as sample SQL and computer code to read and write a chemical SQLite database file.  It is hoped that such a file can serve as a universal molecular file format, or perhaps more humbly as a unified molecular file format.
 
-###<a name="references"></a> References ###
+### <a name="references"></a> References ###
 These references are not availbale in a on-line form.
 
 1. <a name="convrt"></a>Computer-Assisted Drug Design, Y.C. Martin, K.H. Kim, T.D. Koschmann, TJ O'Donnell, Proceedings of the VI International Conference on Computers in Chemical Research and Education (ICCCRE), Washington, D.C., July, 1982.
